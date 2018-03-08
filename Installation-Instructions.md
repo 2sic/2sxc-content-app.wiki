@@ -11,8 +11,8 @@ Whenever you install 2sxc on a DNN portal, or when you create a new portal on a 
 
 1. Add a _Content_ module to the page
 1. you should now see a dialog asking you to install standard templates, now click on the install button  
-note: if different templates are offered, take the bootstrap3
-note: if you already customized some content on a 2sxc-portal, you can still late-install these, check the manual installation steps further below.
+
+Todo: add screenshot!
 
 ## Manual Installation of Everything
 
